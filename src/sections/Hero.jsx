@@ -17,21 +17,24 @@ export default function Hero() {
     >
       {/* Bold Editorial Background Blocks */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        {/* Left massive pink block */}
-        <div className="absolute top-0 left-0 w-1/3 h-2/3 bg-pink/40" />
-        {/* Bottom right royal blue accent */}
-        <div className="absolute bottom-0 right-0 w-1/2 h-1/3 bg-royal/5" />
-        {/* Thin border lines for magazine grid feel */}
+        {/* Left pink block */}
+        <div className="absolute top-0 left-0 w-1/3 h-2/3 bg-pink/50" />
+        {/* Top royal accent strip */}
+        <div className="absolute top-0 left-1/3 w-1/4 h-1 bg-royal" />
+        {/* Bottom right royal blue block */}
+        <div className="absolute bottom-0 right-0 w-1/2 h-1/3 bg-royal/10" />
+        {/* Warm gold sun block behind portrait */}
+        <div className="absolute top-1/4 right-1/4 w-64 h-64 bg-gold/20 rounded-full blur-3xl" />
+        {/* Magazine grid lines */}
         <div className="absolute top-0 left-1/3 w-[2px] h-full bg-ink/5" />
         <div className="absolute bottom-1/3 right-0 w-full h-[2px] bg-ink/5" />
-        {/* Huge watermark text */}
+        {/* Watermark */}
         <div className="absolute -bottom-20 -left-10 text-[20rem] font-serif font-extrabold leading-none text-ink/[0.03] select-none">
           Ember
         </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-[1.2fr_1fr] gap-12 lg:gap-16 items-center relative z-10">
-        {/* LEFT SIDE: Text */}
         <div className="reveal">
           <div className="flex items-center gap-3 mb-6">
             <span className="w-12 h-[2px] bg-magenta" />
@@ -42,7 +45,7 @@ export default function Hero() {
 
           <h1 className="text-6xl md:text-7xl lg:text-[6.5rem] leading-[0.9] text-ink mb-8">
             Ember <br />
-            <span className="italic font-normal">Manns</span> <br />
+            <span className="italic font-normal">Manns-</span> <br />
             Belle
           </h1>
 
@@ -84,24 +87,22 @@ export default function Hero() {
 
         {/* RIGHT SIDE: Portrait */}
         <div className="reveal flex justify-center lg:justify-end relative">
-          {/* Offset pink background frame */}
-          <div className="absolute inset-0 bg-pink translate-x-4 translate-y-4" />
-          <div className="absolute inset-0 border-2 border-ink translate-x-2 translate-y-2" />
+          {/* Gold offset block */}
+          <div className="absolute inset-0 bg-gold translate-x-6 translate-y-6" />
+          {/* Pink offset block */}
+          <div className="absolute inset-0 bg-pink translate-x-3 translate-y-3" />
+          {/* Ink outline */}
+          <div className="absolute inset-0 border-2 border-ink -translate-x-2 -translate-y-2" />
 
-          {/* The Portrait */}
           <div className="relative w-72 md:w-80 lg:w-96 aspect-[4/5] bg-ink p-2 shadow-2xl group hover:-translate-y-2 transition-transform duration-500">
             <img
               src={site.photo}
               alt={site.name}
               className="w-full h-full object-cover grayscale-[10%] group-hover:grayscale-0 transition-all duration-500"
             />
-
-            {/* Tilted Magenta Tag */}
             <div className="absolute -bottom-5 -left-5 bg-magenta text-white font-serif italic px-5 py-2.5 text-xl shadow-xl rotate-[-4deg] group-hover:rotate-0 transition-transform duration-300">
               The Author
             </div>
-
-            {/* Top corner tag */}
             <div className="absolute -top-3 -right-3 bg-royal text-white text-[10px] font-bold tracking-[0.2em] uppercase px-3 py-1.5 rotate-3 shadow-lg">
               Est. NYC
             </div>
@@ -113,7 +114,9 @@ export default function Hero() {
       <div className="absolute bottom-0 left-0 w-full border-t-2 border-ink py-3 px-6 bg-canvas">
         <div className="max-w-7xl mx-auto flex justify-between items-center text-[10px] font-bold tracking-[0.3em] uppercase text-ink">
           <span>Issue 01 · Featured Author</span>
-          <span className="hidden md:inline">Two Books · One Voice</span>
+          <span className="hidden md:inline text-royal">
+            Two Books · One Voice
+          </span>
           <span>Scroll to explore ↓</span>
         </div>
       </div>

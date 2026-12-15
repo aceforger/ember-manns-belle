@@ -3,7 +3,7 @@ import { site } from "../data/site";
 
 function Stars({ count }) {
   return (
-    <div className="flex gap-1 text-magenta mb-2">
+    <div className="flex gap-1 text-gold mb-2">
       {[1, 2, 3, 4, 5].map((n) => (
         <svg
           key={n}
@@ -39,7 +39,6 @@ export default function Books() {
               written with an edge.
             </p>
           </div>
-          {/* Giant watermark number */}
           <div className="absolute -top-10 right-6 text-[18rem] leading-none font-serif text-ink/[0.04] pointer-events-none select-none hidden md:block">
             02
           </div>
@@ -58,7 +57,7 @@ export default function Books() {
           const accentHover =
             book.accent === "royal" ? "hover:bg-royal" : "hover:bg-magenta";
           const bgTint =
-            book.accent === "royal" ? "bg-royal/[0.04]" : "bg-magenta/[0.05]";
+            book.accent === "royal" ? "bg-royal/[0.06]" : "bg-magenta/[0.07]";
           const accentHex =
             book.accent === "royal"
               ? "rgba(30,44,122,0.35)"
@@ -82,7 +81,6 @@ export default function Books() {
               >
                 {/* COVER COLUMN */}
                 <div className="relative flex justify-center lg:justify-start reveal">
-                  {/* Stacked "paper" behind the cover */}
                   <div
                     className="absolute -bottom-4 -right-4 w-60 md:w-80 h-full border-2 border-ink"
                     style={{ transform: "translate(16px, 16px)" }}
@@ -92,7 +90,6 @@ export default function Books() {
                     style={{ transform: "translate(8px, 8px)", opacity: 0.5 }}
                   />
 
-                  {/* The Book Cover with Flip */}
                   <div
                     className="relative w-60 md:w-80 cursor-pointer group perspective-1000 reveal"
                     onClick={() => book.backCover && setFlippedBook(book)}
@@ -102,7 +99,6 @@ export default function Books() {
                       className="relative w-full aspect-[2/3] transition-transform duration-700"
                       style={{ transformStyle: "preserve-3d" }}
                     >
-                      {/* Front */}
                       <img
                         src={book.cover}
                         alt={book.title}
@@ -112,8 +108,6 @@ export default function Books() {
                           boxShadow: `12px 12px 0 ${accentHex}`,
                         }}
                       />
-
-                      {/* Back (only appears when backCover exists and hovered/clicked) */}
                       {book.backCover && (
                         <img
                           src={book.backCover}
@@ -123,8 +117,6 @@ export default function Books() {
                         />
                       )}
                     </div>
-
-                    {/* Hover hint tag */}
                     {book.backCover && (
                       <div
                         className={`absolute -bottom-4 -left-4 ${accentBg} text-white font-bold text-[10px] tracking-[0.2em] uppercase px-3 py-1.5 rotate-[-4deg] shadow-lg group-hover:hidden`}
@@ -137,7 +129,6 @@ export default function Books() {
 
                 {/* TEXT COLUMN */}
                 <div className="reveal">
-                  {/* Category + Index */}
                   <div className="flex items-center gap-3 mb-4">
                     <span className={`w-10 h-[2px] ${accentBg}`} />
                     <span
@@ -148,24 +139,20 @@ export default function Books() {
                     </span>
                   </div>
 
-                  {/* Title */}
                   <h3 className="text-4xl md:text-6xl lg:text-7xl font-serif text-ink leading-[0.95] mb-8">
                     {book.title}
                   </h3>
 
-                  {/* Quote-style first line */}
                   <p
                     className={`text-xl md:text-2xl font-serif italic text-ink/80 border-l-4 ${accentBorder} pl-5 mb-8 leading-relaxed`}
                   >
                     {book.blurb}
                   </p>
 
-                  {/* Body */}
                   <p className="text-lg text-ink/70 leading-relaxed mb-8">
                     {book.extendedBlurb}
                   </p>
 
-                  {/* Reviews */}
                   {book.reviews && book.reviews.length > 0 && (
                     <div className="border-t-2 border-ink pt-6 mb-8">
                       <p
@@ -189,7 +176,6 @@ export default function Books() {
                     </div>
                   )}
 
-                  {/* CTAs */}
                   <div className="flex flex-wrap items-center gap-4">
                     {book.buyLink ? (
                       <a
@@ -218,35 +204,6 @@ export default function Books() {
                         Buy Link Coming Soon
                       </span>
                     )}
-
-                    {book.backCover && (
-                      <button
-                        onClick={() => setFlippedBook(book)}
-                        className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] uppercase text-ink hover:text-magenta transition-colors group/back"
-                      >
-                        <svg
-                          className="w-4 h-4"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth="2"
-                            d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
-                          />
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth="2"
-                            d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
-                          />
-                        </svg>
-                        View Back Cover
-                        <span className="w-0 group-hover/back:w-6 h-[1px] bg-magenta transition-all duration-300" />
-                      </button>
-                    )}
                   </div>
                 </div>
               </div>
@@ -256,7 +213,7 @@ export default function Books() {
       </div>
 
       {/* Giant closing line */}
-      <div className="bg-ink text-canvas py-16 text-center">
+      <div className="bg-royal text-canvas py-16 text-center">
         <p className="font-serif italic text-2xl md:text-4xl">
           And the story continues...
         </p>
