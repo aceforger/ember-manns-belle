@@ -17,7 +17,7 @@ export default function About() {
             About the Author
           </p>
           <h2 className="text-4xl md:text-5xl font-serif text-canvas mb-6">
-            Ember Manns-Belle
+            Ember Manos-Belle
           </h2>
           <div className="w-16 h-1 bg-gold mb-8" />
 

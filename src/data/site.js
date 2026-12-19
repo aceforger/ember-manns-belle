@@ -1,11 +1,11 @@
 export const site = {
-  name: "Ember Manns-Belle",
+  name: "Ember Manos-Belle",
   alternateName: "Eileen McManus",
   email: "emanosbelle@gmail.com",
   title: "Author · Traveler · Storyteller",
 
   photo: "/images/ember-profile.png",
-  bio: "Ember Manns-Belle is a traveler and writer. She graduated from Barnard College and City University in New York. She lives and works in the Northeast United States.",
+  bio: "Ember Manos-Belle is a traveler and writer. She graduated from Barnard College and City University in New York. She lives and works in the Northeast United States.",
 
   books: [
     {

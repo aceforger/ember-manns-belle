@@ -45,7 +45,7 @@ export default function Hero() {
 
           <h1 className="text-6xl md:text-7xl lg:text-[6.5rem] leading-[0.9] text-ink mb-8">
             Ember <br />
-            <span className="italic font-normal">Manns-</span> <br />
+            <span className="italic font-normal">Manos-</span> <br />
             Belle
           </h1>
 
